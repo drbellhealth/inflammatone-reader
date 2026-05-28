@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inflammatone-v7.example/sitemap.xml
